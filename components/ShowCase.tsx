@@ -15,23 +15,23 @@ export default function ShowCase() {
           />
         </div>
         <div className="relative bg-[#ece6de]">
-          <h2 className="text-bold absolute top-12 left-20 text-3xl text-black">
+          <h2 className="text-bold absolute top-12 left-12 text-4xl text-black">
             BEETLE PRO Atelier
           </h2>
-          <div className="absolute top-40 left-15 flex items-center justify-between">
-            <div className="">
+          <div className="absolute top-40 left-25 flex items-center justify-between text-5xl">
+            <div className="w-20 flex-col items-center">
               <Button>
                 <ShieldCheck />
               </Button>
               <p className="text-sm">5-year warranty</p>
             </div>
-            <div className="">
+            <div className="w-20 flex-col items-center">
               <Button>
                 <Tag />
               </Button>
               <p className="text-sm">Honest Pricing</p>
             </div>
-            <div className="">
+            <div className="w-18 flex-col items-center">
               <Button>
                 <Award />
               </Button>
