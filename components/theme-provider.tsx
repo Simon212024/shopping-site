@@ -1,9 +1,14 @@
 "use client"
 
 import * as React from "react"
-import { ThemeProvider as NextThemesProvider, useTheme } from "next-themes"
+import { ThemeProvider as NextThemesProvider } from "next-themes"
 
-function ThemeProvider({
+const scriptProps =
+  typeof window === "undefined"
+    ? undefined
+    : ({ type: "application/json" } as const)
+
+export function ThemeProvider({
   children,
   ...props
 }: React.ComponentProps<typeof NextThemesProvider>) {
@@ -13,9 +18,9 @@ function ThemeProvider({
       defaultTheme="system"
       enableSystem
       disableTransitionOnChange
+      scriptProps={scriptProps}
       {...props}
     >
-      <ThemeHotkey />
       {children}
     </NextThemesProvider>
   )
