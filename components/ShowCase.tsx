@@ -10,9 +10,11 @@ export default function ShowCase() {
         <div className="ml-6 rounded-2xl">
           <img src="./images/sitting.png" alt="Sitting room" />
         </div>
-        <div className="bg-gray-600">
-          <h2 className="text-bold text-3xl text-black">BEETLE PRO Atelier</h2>
-          <div className="">
+        <div className="relative bg-[#ece6de]">
+          <h2 className="text-bold absolute top-6 left-6 text-3xl text-black">
+            BEETLE PRO Atelier
+          </h2>
+          <div className="flex items-center justify-between">
             <div className="">
               <Button>
                 <ShieldCheck />
@@ -32,7 +34,7 @@ export default function ShowCase() {
               <p>5-year warranty</p>
             </div>
           </div>
-          <div className="">
+          <div className="absolute bottom-10">
             <Link href="/collections">
               <Button>Explore the collection</Button>
             </Link>
