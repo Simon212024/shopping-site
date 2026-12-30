@@ -17,6 +17,9 @@ export default function HomePage() {
 
       {/* About us */}
       <AboutUs />
+
+      {/*Offer zone */}
+      <OfferZone />
     </div>
   )
 }
