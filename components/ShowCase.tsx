@@ -5,8 +5,8 @@ import Link from "next/link"
 
 export default function ShowCase() {
   return (
-    <div className="p-6">
-      <div className="grid h-[400px] grid-cols-3 gap-0">
+    <div className="ml-5 size-300 p-6">
+      <div className="grid grid-cols-3 gap-0">
         <div className="ml-6">
           <img
             className="rounded-l-full"
@@ -15,7 +15,7 @@ export default function ShowCase() {
           />
         </div>
         <div className="relative bg-[#ece6de]">
-          <h2 className="text-bold absolute top-12 left-12 text-4xl text-black">
+          <h2 className="text-bold absolute top-12 left-10 text-4xl text-black">
             BEETLE PRO Atelier
           </h2>
           <div className="absolute top-40 left-25 flex items-center justify-between text-5xl">

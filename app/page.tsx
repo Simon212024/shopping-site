@@ -2,6 +2,7 @@ import AboutUs from "@/components/AboutUs"
 import FeaturedProducts from "@/components/FeaturedProducts"
 import HeroSection from "@/components/HeroSection"
 import NavBar from "@/components/NavBar"
+import NextShopItems from "@/components/NextShopItems"
 import OfferZone from "@/components/OfferZone"
 import ShowCase from "@/components/ShowCase"
 
@@ -25,6 +26,8 @@ export default function HomePage() {
 
       {/* Show case page */}
       <ShowCase />
+      {/* Next shoppicks*/}
+      <NextShopItems />
     </div>
   )
 }
