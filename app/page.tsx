@@ -1,3 +1,4 @@
+import AboutUs from "@/components/AboutUs"
 import FeaturedProducts from "@/components/FeaturedProducts"
 import HeroSection from "@/components/HeroSection"
 import NavBar from "@/components/NavBar"
@@ -13,6 +14,9 @@ export default function HomePage() {
 
       {/* featured products*/}
       <FeaturedProducts />
+
+      {/* About us */}
+      <AboutUs />
     </div>
   )
 }
