@@ -36,11 +36,11 @@ export default function AboutUs() {
           </Button>
           <p className="ml-4 text-sm text-gray-700">Sustainable materials</p>
         </div>
-        <div className="flex w-5 items-center rounded-2xl bg-white">
+        <div className="flex w-7 items-center rounded-2xl bg-white">
           <Button className="rounded-2xl bg-gray-300 text-black">
             <Sofa />
           </Button>
-          <p className="ml-4 text-sm text-gray-700">
+          <p className="mt-4 ml-4 text-sm text-gray-700">
             Designed for everyday living
           </p>
         </div>
