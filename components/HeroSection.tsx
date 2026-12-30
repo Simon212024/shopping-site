@@ -29,7 +29,7 @@ export default function HeroSection() {
             <div className="flex items-center justify-center gap-1 rounded-3xl bg-[#f4f2ef] p-2">
               <img
                 className="h-auto w-[100px] object-cover p-3 transition-transform duration-300 ease-in-out hover:scale-110"
-                src="/images/chair.png"
+                src="/images/mira-lounge-chair.png"
                 alt="Chair"
               />
             </div>

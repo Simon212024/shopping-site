@@ -87,31 +87,35 @@ export default function FeaturedProducts() {
         <Button>Shop now</Button>
       </div>
       <div className="mt-8 grid grid-cols-4 gap-3">
-        <div className="">
-          <div className="relative rounded-2xl bg-[#f4f2ef] p-3">
-            <img className="w-[300px]" src="/images/chair.png" alt="" />
-            <p className="absolute top-1 left-2 rounded-full bg-white px-3 py-1 text-xs">
-              Best seller
-            </p>
-            <Button
-              size="icon"
-              className="absolute top-1 right-2 bg-white text-black"
-            >
-              <Heart />
-            </Button>
-            <Button className="w-full">
-              <Plus /> Add to Bag
-            </Button>
-          </div>
-          <div>
-            <h2 className="font-bold">Arlo Three-seat sofa</h2>
-            <p>Living</p>
-            <div>
-              <span className="font-bold">$1,890</span>
-              <s className="ml-2">$2,290</s>
+        {products.map((product, index) => {
+          return (
+            <div key={index} className="">
+              <div className="relative rounded-2xl bg-[#f4f2ef] p-3">
+                <img className="w-[300px]" src={product.image} alt="" />
+                <p className="absolute top-1 left-2 rounded-full bg-white px-3 py-1 text-xs">
+                  {product.badge}
+                </p>
+                <Button
+                  size="icon"
+                  className="absolute top-1 right-2 bg-white text-black"
+                >
+                  <Heart />
+                </Button>
+                <Button className="w-full">
+                  <Plus /> Add to Bag
+                </Button>
+              </div>
+              <div>
+                <h2 className="font-bold">{product.name}</h2>
+                <p>{product.category}</p>
+                <div>
+                  <span className="font-bold">${product.price}</span>
+                  <s className="ml-2 text-gray-600">${product.originalPrice}</s>
+                </div>
+              </div>
             </div>
-          </div>
-        </div>
+          )
+        })}
       </div>
     </div>
   )
