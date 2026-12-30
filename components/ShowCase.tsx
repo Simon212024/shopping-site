@@ -5,33 +5,33 @@ import Link from "next/link"
 
 export default function ShowCase() {
   return (
-    <div className="p-6">
+    <div className="rounded-2x1 h-2x1 p-6">
       <div className="grid grid-cols-3 gap-0">
         <div className="ml-6 rounded-2xl">
           <img src="./images/sitting.png" alt="Sitting room" />
         </div>
         <div className="relative bg-[#ece6de]">
-          <h2 className="text-bold absolute top-6 left-6 text-3xl text-black">
+          <h2 className="text-bold absolute top-12 left-20 text-3xl text-black">
             BEETLE PRO Atelier
           </h2>
-          <div className="flex items-center justify-between">
+          <div className="absolute top-40 left-15 flex items-center justify-between">
             <div className="">
               <Button>
                 <ShieldCheck />
               </Button>
-              <p>5-year warranty</p>
+              <p className="text-sm">5-year warranty</p>
             </div>
             <div className="">
               <Button>
                 <Tag />
               </Button>
-              <p>5-year warranty</p>
+              <p className="text-sm">Honest Pricing</p>
             </div>
             <div className="">
               <Button>
                 <Award />
               </Button>
-              <p>5-year warranty</p>
+              <p className="text-sm">Built to last</p>
             </div>
           </div>
           <div className="absolute bottom-10">
