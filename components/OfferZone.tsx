@@ -16,7 +16,7 @@ export default function OfferZone() {
           </Button>
         </div>
       </div>
-      <div className="">
+      <div className="grid grid-cols-2 gap-2">
         <div className="relative mt-5">
           <img src="./images/sofa.png" alt="Sofa" />
           <div className="">
@@ -25,6 +25,18 @@ export default function OfferZone() {
             </h3>
             <p className="absolute top-30 left-8 text-gray-300">
               Deep seats in boucle, linen and weave
+            </p>
+            <Button className="absolute bottom-10 left-6">Shop here</Button>
+          </div>
+        </div>
+        <div className="relative mt-5">
+          <img src="./images/dinning.png" alt="Dinning" />
+          <div className="">
+            <h3 className="absolute top-15 left-7 text-4xl font-bold text-white">
+              25% off dinning seats
+            </h3>
+            <p className="absolute top-30 left-8 text-gray-300">
+              Round tables and sculpted chairs for slow dinners
             </p>
             <Button className="absolute bottom-10 left-6">Shop here</Button>
           </div>

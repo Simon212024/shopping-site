@@ -3,6 +3,7 @@ import FeaturedProducts from "@/components/FeaturedProducts"
 import HeroSection from "@/components/HeroSection"
 import NavBar from "@/components/NavBar"
 import OfferZone from "@/components/OfferZone"
+import ShowCase from "@/components/ShowCase"
 
 export default function HomePage() {
   return (
@@ -21,6 +22,9 @@ export default function HomePage() {
 
       {/*Offer zone */}
       <OfferZone />
+
+      {/* Show case page */}
+      <ShowCase />
     </div>
   )
 }
