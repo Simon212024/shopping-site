@@ -5,7 +5,7 @@ import Link from "next/link"
 
 export default function ShowCase() {
   return (
-    <div className="ml-5 size-300 p-6">
+    <div className="mt-8 ml-5 size-300 h-auto p-6">
       <div className="grid grid-cols-3 gap-0">
         <div className="ml-6">
           <img
@@ -50,4 +50,13 @@ export default function ShowCase() {
       </div>
     </div>
   )
+}
+
+{
+  /* <div>
+        <div className="mb-30 px-6 py-4">
+          <img src="./images/arc-cane-cabinet.png" alt="" />
+          <div className=""></div>
+        </div>
+      </div> */
 }
