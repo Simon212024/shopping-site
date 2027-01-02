@@ -5,7 +5,7 @@ export default function LivingRoom() {
   return (
     <div className="p-10">
       <p className="text-sm text-gray-500">Shop the look</p>
-      <div className="flex items-center justify-between">
+      <div className="mt-3 flex items-center justify-between">
         <h2 className="text-3xl font-bold">The Quiet living room</h2>
         <Button>Shop All Funiture</Button>
       </div>
